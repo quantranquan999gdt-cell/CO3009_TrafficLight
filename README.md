@@ -103,15 +103,14 @@ Core/
 1. Open the project in **STM32CubeIDE** (`File` -> `Open Projects from File System...`).
 2. Connect the **XNUCLEO-F103RB** board via ST-Link USB.
 3. Build the firmware with `Ctrl + B` (verify `0 errors`).
-4. Flash and run with `Ctrl + F11`.
+4. Flash and run 
 
 ---
 
 ## 6. Demo & Team Information
 
-- **Demo Video:** `[Insert YouTube / Google Drive Link Here]`
-- **Course:** CO3009 — Microcontrollers (HCMUT-VNU-HCM, Class CC02)
-- **Team Members:**
-  - `[Member 1 Name — Student ID]`
-  - `[Member 2 Name — Student ID]`
-  - `[Member 3 Name — Student ID]`
+- **Demo Video:** `[[Insert YouTube / Google Drive Link Here](https://drive.google.com/file/d/1bd4mSfcRnVHCJ2OQYc-xEFiBJpPJR7dU/view?usp=drive_link)]`
+- **Course:** CO3009 — Microcontrollers (HCMUT-VNU-HCM, Class CC01)
+- **Team Member:**
+  - `[Tran Minh Quan- 2353016]`
+ 
