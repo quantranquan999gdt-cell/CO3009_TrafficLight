@@ -109,7 +109,7 @@ Core/
 
 ## 6. Demo & Team Information
 
-- **Demo Video:** `[[Insert YouTube / Google Drive Link Here](https://drive.google.com/file/d/1bd4mSfcRnVHCJ2OQYc-xEFiBJpPJR7dU/view?usp=drive_link)]`
+- **Demo Video:** `[https://drive.google.com/file/d/1bd4mSfcRnVHCJ2OQYc-xEFiBJpPJR7dU/view?usp=drive_link]`
 - **Course:** CO3009 — Microcontrollers (HCMUT-VNU-HCM, Class CC01)
 - **Team Member:**
   - `[Tran Minh Quan- 2353016]`
